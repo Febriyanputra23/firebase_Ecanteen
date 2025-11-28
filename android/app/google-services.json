@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "855626617414",
+    "project_id": "ecanteen-362458302042",
+    "storage_bucket": "ecanteen-362458302042.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:855626617414:android:69f70b2a2381ff455ef047",
+        "android_client_info": {
+          "package_name": "com.example.e_canteen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6Ix5bW4tp8PUnK5MRwXU8xgp_jX6dgvg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
